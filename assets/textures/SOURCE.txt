@@ -1,0 +1,7 @@
+﻿Source: ambientCG Snow006 (CC0)
+URL: https://ambientcg.com/view?id=Snow006
+Package: Snow006_2K-PNG.zip
+Maps: Color -> snow_albedo.png, NormalGL -> snow_normal.png, Roughness -> snow_roughness.png
+Physical size: ca. 2.5 m x 2.5 m
+Installed: 2026-07-22
+Fallback archive: assets/textures/archive/Snow004_1K/
